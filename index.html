@@ -363,9 +363,9 @@ main{position:relative;z-index:1}
 <li>點名稱看照片和評論，每天都能打開 Google 地圖路線</li>
 <li>行程可以下載成 PDF、文字檔</li>
 </ul>
-<a class="btn" href="https://line.me/R/ti/p/@554leuor" target="_blank" rel="noopener">立即購買 →</a>
+<a class="btn" href="https://api.payuni.com.tw/api/uop/receive_info/2/1/HTCU1151101000484/yFoTU7Vswppkudfc5NHH7" target="_blank" rel="noopener">立即購買 →</a>
 <p class="paynote">💳 提供信用卡付款</p>
-<div class="linebox"><p>付款完成後，請在官方 LINE 傳<b>訂單編號</b>，核對後就會傳使用連結給你。</p><a href="https://line.me/R/ti/p/@554leuor" target="_blank" rel="noopener">💬 加入官方 LINE「Yun端」→</a></div>
+<div class="linebox"><p>付款完成後，請到官方 LINE「Yun端」（ID：<b>@554leuor</b>），直接輸入你的<b>訂單編號</b>，核對後會在 24 小時內傳使用連結給你。<br><small>請直接打字傳訂單編號，不要只傳截圖。</small></p><a href="https://line.me/R/ti/p/@554leuor" target="_blank" rel="noopener">💬 加入官方 LINE「Yun端」→</a></div>
 <a class="upsell" href="#combo" data-go="combo">再加 NT$100，連「旅遊預算記帳工具」一起帶走 →</a>
 </section>
 
@@ -566,8 +566,8 @@ main{position:relative;z-index:1}
 <section class="card" id="how" aria-labelledby="h-how">
 <h2 id="h-how">購買流程</h2>
 <ol>
-<li><div><b>點「立即購買」付款</b><span>使用信用卡付款</span></div></li>
-<li><div><b>加官方 LINE「Yun端」</b><span>私訊告知買了哪個方案，並傳訂單編號給我（不用傳整張截圖）</span></div></li>
+<li><div><b>點「立即購買」刷卡付款</b><span>旅遊行程規劃助手可以直接線上刷卡；預算記帳工具和組合方案的付款連結準備中，目前請先加官方 LINE 購買</span></div></li>
+<li><div><b>到官方 LINE「Yun端」輸入訂單編號</b><span>LINE ID：@554leuor。請直接打字傳訂單編號，不要只傳截圖</span></div></li>
 <li><div><b>收到使用連結</b><span>核對後在 LINE 傳給你，24 小時內回覆；組合方案會一次給兩個連結</span></div></li>
 </ol>
 </section>
@@ -635,7 +635,7 @@ main{position:relative;z-index:1}
 <p class="bye">準備好了嗎？祝你旅途愉快 ♡</p></div>
 <footer>有任何問題，歡迎加官方 LINE 詢問 ☁️<br><a href="https://line.me/R/ti/p/@554leuor" target="_blank" rel="noopener" style="color:var(--main)">https://line.me/R/ti/p/@554leuor</a><br>聯絡信箱：<a href="mailto:c1231335388@gmail.com" style="color:var(--main)">c1231335388@gmail.com</a><br>© Yun端</footer>
 </main>
-<div class="buybar"><a href="https://line.me/R/ti/p/@554leuor" target="_blank" rel="noopener" id="buyBar">慶祝價 NT$299・立即購買 →</a></div>
+<div class="buybar"><a href="https://api.payuni.com.tw/api/uop/receive_info/2/1/HTCU1151101000484/yFoTU7Vswppkudfc5NHH7" target="_blank" rel="noopener" id="buyBar">慶祝價 NT$299・立即購買 →</a></div>
 <script>
 (function(){var bar=document.querySelector('.buybar'),t=document.querySelectorAll('.ticket');if(!bar||!t.length||!('IntersectionObserver' in window))return;
 var a=bar.querySelector('a'),vis={};var io=new IntersectionObserver(function(e){e.forEach(function(x){vis[x.target.id||x.target.className]=x.isIntersecting&&x.target.offsetParent!==null});var on=Object.keys(vis).some(function(k){return vis[k]});bar.classList.toggle('off',on);if(on){a.setAttribute('tabindex','-1');bar.setAttribute('aria-hidden','true')}else{a.removeAttribute('tabindex');bar.removeAttribute('aria-hidden')}},{threshold:0.15});t.forEach(function(x){io.observe(x)});})();
@@ -646,12 +646,12 @@ new IntersectionObserver(function(e,o){if(e[0].isIntersecting){b.classList.add('
 </script>
 <script>
 (function(){
-var P={plan:{t:'Yun端｜旅遊行程規劃助手',bar:'慶祝價 NT$299・立即購買 →'},budget:{t:'Yun端｜旅遊預算與花費管理',bar:'NT$199・立即購買 →'},combo:{t:'Yun端｜旅遊全攻略組合',bar:'組合價 NT$399・現省 NT$99 →'}};
+var P={plan:{t:'Yun端｜旅遊行程規劃助手',bar:'慶祝價 NT$299・立即購買 →',href:'https://api.payuni.com.tw/api/uop/receive_info/2/1/HTCU1151101000484/yFoTU7Vswppkudfc5NHH7'},budget:{t:'Yun端｜旅遊預算與花費管理',bar:'NT$199・立即購買 →',href:'https://line.me/R/ti/p/@554leuor'},combo:{t:'Yun端｜旅遊全攻略組合',bar:'組合價 NT$399・現省 NT$99 →',href:'https://line.me/R/ti/p/@554leuor'}};
 function show(k,scroll){if(!P[k])k='plan';
 document.querySelectorAll('.panel').forEach(function(x){x.hidden=x.id!=='p-'+k});
 document.querySelectorAll('.ptabs a').forEach(function(a){var on=a.dataset.p===k;a.setAttribute('aria-selected',on);a.classList.toggle('on',on)});
 document.querySelectorAll('.top .chips').forEach(function(n){n.hidden=n.dataset.for!==k});
-document.title=P[k].t;var b=document.getElementById('buyBar');if(b)b.textContent=P[k].bar;
+document.title=P[k].t;var b=document.getElementById('buyBar');if(b){b.textContent=P[k].bar;b.href=P[k].href;}
 if(scroll)window.scrollTo(0,0);}
 function fromHash(sc){var h=location.hash.slice(1);if(P[h])show(h,sc);else{var el=h&&document.getElementById(h),pn=el&&el.closest('.panel');show(pn?pn.id.slice(2):(document.querySelector('.ptabs a.on')||{dataset:{p:'plan'}}).dataset.p,false);if(el)setTimeout(function(){el.scrollIntoView()},0)}}
 document.addEventListener('click',function(e){var a=e.target.closest('[data-p],[data-go]');if(!a)return;e.preventDefault();var k=a.dataset.p||a.dataset.go;history.pushState(null,'','#'+k);show(k,true)});
