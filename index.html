@@ -546,7 +546,8 @@ main{position:relative;z-index:1}
 <li>排好的行程可以直接匯入記帳工具</li>
 <li>付款後兩個使用連結一起給你</li>
 </ul>
-<a class="btn" href="https://line.me/R/ti/p/@554leuor" target="_blank" rel="noopener">購買組合方案 →</a>
+<a class="btn" href="https://api.payuni.com.tw/api/uop/receive_info/2/1/HTCU1151101000484/jShMdvAtiRcqQmHNSQ4RU" target="_blank" rel="noopener">購買組合方案 →</a>
+<p class="paynote" style="font-size:14px;color:var(--sub);margin-top:10px">付款完成後，請到官方 LINE「Yun端」（ID：<b>@554leuor</b>）輸入訂單編號，核對後會一次傳兩個使用連結給你。</p>
 <p class="paynote">💳 提供信用卡付款</p>
 </div>
 </section>
@@ -566,7 +567,7 @@ main{position:relative;z-index:1}
 <section class="card" id="how" aria-labelledby="h-how">
 <h2 id="h-how">購買流程</h2>
 <ol>
-<li><div><b>點「立即購買」刷卡付款</b><span>行程規劃助手、預算記帳工具都可以直接線上刷卡；組合方案的付款連結準備中，目前請先加官方 LINE 購買</span></div></li>
+<li><div><b>點「立即購買」刷卡付款</b><span>三個方案都可以直接線上刷卡</span></div></li>
 <li><div><b>到官方 LINE「Yun端」輸入訂單編號</b><span>LINE ID：@554leuor。請直接打字傳訂單編號，不要只傳截圖</span></div></li>
 <li><div><b>收到使用連結</b><span>核對後在 LINE 傳給你，24 小時內回覆；組合方案會一次給兩個連結</span></div></li>
 </ol>
@@ -646,7 +647,7 @@ new IntersectionObserver(function(e,o){if(e[0].isIntersecting){b.classList.add('
 </script>
 <script>
 (function(){
-var P={plan:{t:'Yun端｜旅遊行程規劃助手',bar:'慶祝價 NT$299・立即購買 →',href:'https://api.payuni.com.tw/api/uop/receive_info/2/1/HTCU1151101000484/yFoTU7Vswppkudfc5NHH7'},budget:{t:'Yun端｜旅遊預算與花費管理',bar:'NT$199・立即購買 →',href:'https://api.payuni.com.tw/api/uop/receive_info/2/1/HTCU1151101000484/CNBRUUh5NoHfUiqGXvUcT'},combo:{t:'Yun端｜旅遊全攻略組合',bar:'組合價 NT$399・現省 NT$99 →',href:'https://line.me/R/ti/p/@554leuor'}};
+var P={plan:{t:'Yun端｜旅遊行程規劃助手',bar:'慶祝價 NT$299・立即購買 →',href:'https://api.payuni.com.tw/api/uop/receive_info/2/1/HTCU1151101000484/yFoTU7Vswppkudfc5NHH7'},budget:{t:'Yun端｜旅遊預算與花費管理',bar:'NT$199・立即購買 →',href:'https://api.payuni.com.tw/api/uop/receive_info/2/1/HTCU1151101000484/CNBRUUh5NoHfUiqGXvUcT'},combo:{t:'Yun端｜旅遊全攻略組合',bar:'組合價 NT$399・現省 NT$99 →',href:'https://api.payuni.com.tw/api/uop/receive_info/2/1/HTCU1151101000484/jShMdvAtiRcqQmHNSQ4RU'}};
 function show(k,scroll){if(!P[k])k='plan';
 document.querySelectorAll('.panel').forEach(function(x){x.hidden=x.id!=='p-'+k});
 document.querySelectorAll('.ptabs a').forEach(function(a){var on=a.dataset.p===k;a.setAttribute('aria-selected',on);a.classList.toggle('on',on)});
