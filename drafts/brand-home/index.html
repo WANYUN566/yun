@@ -42,27 +42,28 @@ a:focus-visible,button:focus-visible{outline:1px solid var(--rose);outline-offse
 .promise li+li::before{content:"·";margin:0 14px;color:var(--rose)}
 @media(max-width:520px){.promise{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:320px;margin-inline:auto}.promise li+li::before{content:none}.promise li{border:1px solid var(--line);border-radius:999px;padding:4px 0}}
 /* 商品 */
-.sec{padding-block:70px 0}
+.sec{padding-block:56px 0}
 .sec-h{text-align:center;margin-bottom:34px}
 .sec-h h2{font-family:var(--serif);font-weight:500;font-size:32px;letter-spacing:.14em;margin:6px 0 0}
 .filter{display:flex;justify-content:center;gap:26px;margin-top:18px}
 .filter button{font:inherit;font-size:14px;color:var(--sub);background:none;border:0;border-bottom:1px solid transparent;padding:2px 0;cursor:pointer;letter-spacing:.12em}
 .filter button[aria-pressed="true"]{color:var(--ink);border-color:var(--ink)}
-.grid{display:grid;gap:56px 28px}
-@media(min-width:720px){.grid{grid-template-columns:repeat(3,1fr)}}
+.grid{display:grid;gap:34px 14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid>.prod:last-child:nth-child(odd){grid-column:1/-1;width:calc(50% - 7px);justify-self:center}
+@media(min-width:720px){.grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:44px 22px;justify-content:center}.grid>.prod:last-child:nth-child(odd){grid-column:auto;width:auto}.grid:has(>.prod:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,220px))}}
 .prod{display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0}
-.arch{width:min(260px,78%);aspect-ratio:3/4;border-radius:999px 999px 6px 6px;overflow:hidden;display:flex;align-items:flex-end;justify-content:center;padding-top:34px}
-.arch img{width:70%;height:100%;object-fit:cover;object-position:top;border-radius:14px 14px 0 0;box-shadow:0 8px 24px rgba(74,63,60,.14);display:block}
+.arch{width:min(190px,100%);aspect-ratio:3/4;border-radius:999px 999px 6px 6px;overflow:hidden;display:flex;align-items:flex-end;justify-content:center;padding-top:22px}
+.arch img{width:72%;height:100%;object-fit:cover;object-position:top;border-radius:14px 14px 0 0;box-shadow:0 8px 24px rgba(74,63,60,.14);display:block}
 @media(prefers-reduced-motion:no-preference){.arch img{transition:transform .5s ease}.prod:hover .arch img{transform:translateY(-6px)}}
-.prod .cat{margin:22px 0 0;font-size:12px;letter-spacing:.3em;color:var(--sub)}
-.prod h3{font-family:var(--serif);font-weight:500;font-size:24px;letter-spacing:.08em;margin:6px 0 4px}
-.prod p{margin:0;font-size:15.5px;color:var(--sub)}
-.prod .pr{margin-top:14px;font-family:var(--serif);font-size:30px;font-weight:600;letter-spacing:.04em;line-height:1.2;font-variant-numeric:tabular-nums}
-.prod .pr small{font-family:var(--sans);font-size:12px;font-weight:300;color:var(--sub);letter-spacing:.1em;margin-left:6px}
-.prod .more{margin-top:10px;font-size:13px;letter-spacing:.2em;border-bottom:1px solid var(--line);padding-bottom:3px}
+.prod .cat{margin:14px 0 0;font-size:11px;letter-spacing:.24em;color:var(--sub)}
+.prod h3{font-family:var(--serif);font-weight:500;font-size:17px;line-height:1.45;letter-spacing:.03em;margin:4px 0 2px;text-wrap:balance}
+.prod p{margin:0;font-size:13.5px;line-height:1.6;color:var(--sub);text-wrap:balance}
+.prod .pr{margin-top:8px;font-family:var(--serif);font-size:22px;font-weight:600;letter-spacing:.04em;line-height:1.2;font-variant-numeric:tabular-nums}
+.prod .pr small{display:block;font-family:var(--sans);font-size:11px;font-weight:300;color:var(--sub);letter-spacing:.1em;margin-left:6px}
+.prod .more{margin-top:8px;font-size:12.5px;letter-spacing:.16em;border-bottom:1px solid var(--line);padding-bottom:3px}
 .prod:hover .more{border-color:var(--rose);color:var(--rose)}
 /* 組合 */
-.combo{display:grid;gap:18px;align-items:center;margin-top:70px;padding:36px 28px;background:var(--paper);border:1px solid var(--line);border-radius:6px;text-align:center}
+.combo{display:grid;gap:18px;align-items:center;margin-top:48px;padding:36px 28px;background:var(--paper);border:1px solid var(--line);border-radius:6px;text-align:center}
 .combo .cat{font-size:12px;letter-spacing:.3em;color:var(--rose);margin:0}
 .combo h3{font-family:var(--serif);font-weight:500;font-size:28px;letter-spacing:.1em;margin:8px 0 6px}
 .combo p{margin:0;color:var(--sub);font-size:14.5px}
