@@ -130,24 +130,23 @@ footer a{border-bottom:1px solid var(--line)}
 .hero .rule{display:none}
 .scene{display:block;width:min(400px,100%);height:auto;margin:22px auto 6px}
 @media(prefers-reduced-motion:no-preference){
-.scene .hearts path{opacity:0;transform-box:fill-box;transform-origin:center;animation:rise 4.5s ease-out infinite}
-.scene .hearts .h2{animation-delay:1.5s}.scene .hearts .h3{animation-delay:3s}
-@keyframes rise{0%{opacity:0;translate:0 4px}20%{opacity:1}100%{opacity:0;translate:4px -46px}}
-.scene .ck{opacity:0}.scene .c1{animation:ck1 7s infinite}.scene .c2{animation:ck2 7s infinite}.scene .c3{animation:ck3 7s infinite}
-@keyframes ck1{0%,12%{opacity:0}16%,88%{opacity:1}94%,100%{opacity:0}}
-@keyframes ck2{0%,28%{opacity:0}32%,88%{opacity:1}94%,100%{opacity:0}}
-@keyframes ck3{0%,44%{opacity:0}48%,88%{opacity:1}94%,100%{opacity:0}}
-.scene .btn{transform-box:fill-box;transform-origin:center;animation:tap 7s infinite}
-@keyframes tap{0%,58%,66%,100%{transform:scale(1)}62%{transform:scale(.88)}}
-.scene .nck{stroke-dasharray:26;stroke-dashoffset:26;animation:draw 5s ease-in-out infinite}
-@keyframes draw{0%,10%{stroke-dashoffset:26}35%,85%{stroke-dashoffset:0}95%,100%{stroke-dashoffset:26}}
-.scene .pen{animation:write 5s ease-in-out infinite}
-@keyframes write{0%,10%,40%,100%{transform:translate(0,0)}17%{transform:translate(-3px,2px)}24%{transform:translate(1px,-1px)}31%{transform:translate(-2px,1px)}}
-.scene .lf{transform-box:fill-box;transform-origin:center;animation:nod 3.8s ease-in-out infinite}
-.scene .l2{animation-delay:.9s}.scene .l3{animation-delay:1.8s}.scene .l4{animation-delay:2.7s}
-@keyframes nod{0%,70%,100%{scale:1}80%{scale:1.25}90%{scale:.95}}
+.scene .cloud{animation:drift 14s linear infinite}
+@keyframes drift{0%{transform:translateX(-50px)}100%{transform:translateX(120px)}}
+.scene .lamp{transform-box:view-box;transform-origin:196px 0;animation:swing 5s ease-in-out infinite}
+@keyframes swing{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+.scene .glow{animation:glow 5s ease-in-out infinite}@keyframes glow{0%,100%{opacity:.25}50%{opacity:.5}}
+.scene .mh{transform-box:view-box;transform-origin:312px 58px;animation:spin 8s linear infinite}
+.scene .hh{transform-box:view-box;transform-origin:312px 58px;animation:spin 96s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.scene .cat{transform-box:fill-box;transform-origin:50% 100%;animation:breathe 3.4s ease-in-out infinite}
+@keyframes breathe{0%,100%{transform:scale(1,1)}50%{transform:scale(1.015,1.04)}}
+.scene .tail{transform-box:view-box;transform-origin:226px 178px;animation:swish 3s ease-in-out infinite}
+@keyframes swish{0%,60%,100%{transform:rotate(0)}70%{transform:rotate(-12deg)}80%{transform:rotate(4deg)}}
+.scene .zz text{opacity:0;animation:zz 3.4s ease-out infinite}.scene .z2{animation-delay:1.1s!important}
+@keyframes zz{0%{opacity:0;transform:translate(0,4px)}25%{opacity:1}100%{opacity:0;transform:translate(8px,-14px)}}
 .scene .tw{animation:tw 3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
 @keyframes tw{0%,100%{opacity:.4;transform:scale(.8) rotate(0)}50%{opacity:1;transform:scale(1.15) rotate(45deg)}}
+
 }
 .promise li{display:inline-flex;align-items:center;justify-content:center;gap:6px}
 .promise svg{width:17px;height:17px;flex:0 0 17px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
@@ -173,27 +172,34 @@ body{background-image:radial-gradient(circle at 8% 12%,rgba(242,214,218,.55) 0 6
     <p class="kicker">YUN DUAN · 生活小工具</p>
     <h1>讓日常的小事，<br><em>輕一點。</em></h1>
     <div class="rule"></div>
-    <svg class="scene" viewBox="0 0 360 210" role="img" aria-label="桌上的日常：一杯冒著熱氣的咖啡、攤開的記帳本、顯示待辦清單的手機和一盆小植物">
- <ellipse cx="180" cy="196" rx="168" ry="10" fill="#EBDDD2"/>
- <g class="hearts"><path class="h1" transform="translate(48 96)" d="M0 0 l3 -3 a2.4 2.4 0 0 1 3.4 3.4 l-6.4 6.4 -6.4 -6.4 a2.4 2.4 0 0 1 3.4 -3.4z" fill="#E7A9B2"/><path class="h2" transform="translate(64 98) scale(.75)" d="M0 0 l3 -3 a2.4 2.4 0 0 1 3.4 3.4 l-6.4 6.4 -6.4 -6.4 a2.4 2.4 0 0 1 3.4 -3.4z" fill="#F2C6CC"/><path class="h3" transform="translate(56 94) scale(.6)" d="M0 0 l3 -3 a2.4 2.4 0 0 1 3.4 3.4 l-6.4 6.4 -6.4 -6.4 a2.4 2.4 0 0 1 3.4 -3.4z" fill="#D98C99"/></g>
- <path d="M30 104 h52 l-6 76 a8 8 0 0 1 -8 7 h-24 a8 8 0 0 1 -8 -7z" fill="#F2D6DA"/><path d="M33 130 h46 l-1.4 14 h-43.2z" fill="#B4606F" opacity=".85"/>
- <path d="M80 118 q18 2 14 22 q-3 14 -16 14" fill="none" stroke="#F2D6DA" stroke-width="7" stroke-linecap="round"/>
- <path d="M112 178 l58 -10 l58 10 l0 12 l-58 -6 l-58 6z" fill="#E3DDF2"/>
- <path d="M114 176 l56 -46 l0 50 l-56 8z" fill="#fff"/><path d="M226 176 l-56 -46 l0 50 l56 8z" fill="#FCFAF7"/>
- <g stroke="#E3DDF2" stroke-width="2.4" stroke-linecap="round"><path d="M128 170 l30 -24"/><path d="M134 175 l30 -24"/><path d="M182 146 l30 24"/><path d="M182 154 l24 19"/></g>
- <circle cx="150" cy="160" r="3" fill="#7D6BAE"/><path class="nck" d="M196 168 l6 6 10 -12" fill="none" stroke="#5F8A72" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
- <g class="pen"><rect x="228" y="150" width="56" height="7" rx="3.5" transform="rotate(-18 228 150)" fill="#B4606F"/><path d="M226 158 l-8 5 l3 -9z" fill="#4A3F3C"/></g>
- <g class="phone"><rect x="250" y="66" width="62" height="118" rx="12" fill="#4A3F3C"/><rect x="255" y="75" width="52" height="100" rx="7" fill="#fff"/>
-  <rect x="261" y="83" width="30" height="5" rx="2.5" fill="#B4606F"/>
-  <g><circle cx="265" cy="101" r="4" fill="#F2D6DA"/><rect x="273" y="98" width="28" height="5" rx="2.5" fill="#EFE6E2"/>
-  <circle cx="265" cy="117" r="4" fill="#DCE8DE"/><rect x="273" y="114" width="22" height="5" rx="2.5" fill="#EFE6E2"/>
-  <circle cx="265" cy="133" r="4" fill="#E3DDF2"/><rect x="273" y="130" width="26" height="5" rx="2.5" fill="#EFE6E2"/><path class="ck c1" d="M262.6 101 l1.8 1.8 3.2 -3.6" fill="none" stroke="#4A3F3C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path class="ck c2" d="M262.6 117 l1.8 1.8 3.2 -3.6" fill="none" stroke="#4A3F3C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path class="ck c3" d="M262.6 133 l1.8 1.8 3.2 -3.6" fill="none" stroke="#4A3F3C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <rect class="btn" x="261" y="150" width="40" height="14" rx="7" fill="#B4606F"/><path d="M276 157 l3 3 6 -6" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
- <g class="plant2"><path d="M330 150 q-2 -30 -18 -44 M330 150 q4 -34 22 -46 M330 150 q-10 -18 -26 -18 M330 150 q10 -22 26 -20" fill="none" stroke="#5F8A72" stroke-width="3" stroke-linecap="round"/>
-  <g class="lf l1"><ellipse cx="312" cy="104" rx="9" ry="5" transform="rotate(-40 312 104)" fill="#93B8A0"/></g><g class="lf l2"><ellipse cx="352" cy="102" rx="9" ry="5" transform="rotate(35 352 102)" fill="#93B8A0"/></g><g class="lf l3"><ellipse cx="303" cy="132" rx="8" ry="4.5" transform="rotate(10 303 132)" fill="#B7D0BE"/></g><g class="lf l4"><ellipse cx="357" cy="129" rx="8" ry="4.5" transform="rotate(-15 357 129)" fill="#B7D0BE"/></g></g>
- <path d="M316 150 h28 l-4 36 h-20z" fill="#DCE8DE"/>
- <path d="M100 40 l2.4 6 6 2.4 -6 2.4 -2.4 6 -2.4 -6 -6 -2.4 6 -2.4z" fill="#E3DDF2" class="tw"/>
- </svg>
+    <svg class="scene" viewBox="0 0 360 210" role="img" aria-label="溫馨的居家一角：窗外飄著雲、牆上的時鐘、吊燈、一疊書和一隻睡在坐墊上的貓">
+ <defs><clipPath id="win"><rect x="44" y="34" width="102" height="92" rx="8"/></clipPath></defs>
+ <ellipse cx="180" cy="198" rx="168" ry="9" fill="#EBDDD2"/>
+ <rect x="38" y="28" width="114" height="104" rx="12" fill="#FCFAF7" stroke="#E6D8D0" stroke-width="3"/>
+ <g clip-path="url(#win)"><rect x="44" y="34" width="102" height="92" fill="#FBE6EA"/>
+  <circle cx="118" cy="62" r="13" fill="#F6C9A8"/>
+  <g class="cloud"><path d="M40 92 a10 10 0 0 1 16 -10 a13 13 0 0 1 25 4 a9 9 0 0 1 2 18 h-40 a7 7 0 0 1 -3 -12z" fill="#fff"/></g>
+  <path d="M44 126 q26 -14 52 0 t50 0 v10 h-102z" fill="#DCE8DE"/></g>
+ <path d="M95 34 v92 M44 80 h102" stroke="#E6D8D0" stroke-width="3"/>
+ <rect x="34" y="130" width="122" height="6" rx="3" fill="#E6D8D0"/>
+ <g><rect x="54" y="176" width="62" height="13" rx="3" fill="#B4606F"/><rect x="60" y="164" width="54" height="12" rx="3" fill="#E3DDF2"/><rect x="56" y="153" width="50" height="11" rx="3" fill="#93B8A0"/>
+  <path d="M64 176 v-12 M108 176 v-12" stroke="#fff" stroke-width="1.5" opacity=".6"/></g>
+ <g class="mug"><path d="M72 141 h16 l-1.5 12 h-13z" fill="#F2D6DA"/><path d="M88 144 q6 1 4 5 q-1 2 -5 2" fill="none" stroke="#F2D6DA" stroke-width="2.4"/></g>
+ <g class="lamp"><path d="M196 0 v38" stroke="#4A3F3C" stroke-width="2"/><path d="M182 38 h28 l10 22 h-48z" fill="#F2B8BE"/><circle cx="196" cy="63" r="4" fill="#FBE3B8"/><ellipse class="glow" cx="196" cy="70" rx="26" ry="8" fill="#FBE3B8" opacity=".35"/></g>
+ <g><circle cx="312" cy="58" r="24" fill="#FCFAF7" stroke="#4A3F3C" stroke-width="3"/>
+  <g fill="#C9B9B1"><circle cx="312" cy="40" r="2"/><circle cx="330" cy="58" r="2"/><circle cx="312" cy="76" r="2"/><circle cx="294" cy="58" r="2"/></g>
+  <path class="hh" d="M312 58 v-11" stroke="#4A3F3C" stroke-width="3" stroke-linecap="round"/><path class="mh" d="M312 58 v-17" stroke="#B4606F" stroke-width="2.2" stroke-linecap="round"/><circle cx="312" cy="58" r="2.6" fill="#4A3F3C"/></g>
+ <ellipse cx="262" cy="186" rx="62" ry="13" fill="#E3DDF2"/><ellipse cx="262" cy="182" rx="56" ry="9" fill="#EEE9F8"/>
+ <path class="tail" d="M226 178 q-26 4 -22 -14 q2 -8 10 -6" fill="none" stroke="#E2B9A3" stroke-width="7" stroke-linecap="round"/>
+ <g class="cat"><ellipse cx="258" cy="166" rx="38" ry="19" fill="#EFCDB8"/>
+  <path d="M244 154 q8 -6 18 0" fill="none" stroke="#E2B9A3" stroke-width="3" stroke-linecap="round"/><path d="M234 160 q6 -5 14 0" fill="none" stroke="#E2B9A3" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="290" cy="160" r="17" fill="#EFCDB8"/><path d="M277 150 l3 -15 l10 9z M303 150 l-3 -15 l-10 9z" fill="#EFCDB8"/><path d="M280 147 l1.5 -7 l4.5 4z M300 147 l-1.5 -7 l-4.5 4z" fill="#F2B8BE"/>
+  <path d="M282 160 q3 3 6 0 M293 160 q3 3 6 0" fill="none" stroke="#4A3F3C" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="283" cy="166" r="2.6" fill="#F2B8BE" opacity=".7"/><circle cx="299" cy="166" r="2.6" fill="#F2B8BE" opacity=".7"/>
+  <path d="M290 164 l-1.6 1.6 h3.2z" fill="#B4606F"/><ellipse cx="272" cy="181" rx="9" ry="4" fill="#EFCDB8"/><ellipse cx="292" cy="179" rx="8" ry="4" fill="#EFCDB8"/></g>
+ <g class="zz" fill="#9C8FC4" font-family="Huninn,sans-serif" font-weight="700"><text class="z1" x="306" y="134" font-size="12">z</text><text class="z2" x="316" y="120" font-size="15">z</text></g>
+ <path d="M240 104 l2.4 6 6 2.4 -6 2.4 -2.4 6 -2.4 -6 -6 -2.4 6 -2.4z" fill="#E3DDF2" class="tw"/>
+</svg>
     <p>排行程、旅途記帳、每天記帳。<br>打開手機就能用的線上小工具。</p>
     <a class="down" href="#products">看商品</a>
     <ul class="promise"><li><svg viewBox="0 0 20 20"><rect x="5" y="2" width="10" height="16" rx="2.5"/><path d="M9 15h2"/></svg>不用下載 App</li><li><svg viewBox="0 0 20 20"><path d="M10 17s-6-3.6-6-8a3.4 3.4 0 0 1 6-2.2A3.4 3.4 0 0 1 16 9c0 4.4-6 8-6 8z"/></svg>不用註冊</li><li><svg viewBox="0 0 20 20"><rect x="4" y="9" width="12" height="8" rx="2"/><path d="M7 9V6.5a3 3 0 0 1 6 0V9"/></svg>資料只存在自己手機</li><li><svg viewBox="0 0 20 20"><path d="M10 2.5l2.2 4.6 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5L2.8 7.8l5-.7z"/></svg>一次買斷</li></ul>
