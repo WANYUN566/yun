@@ -146,6 +146,45 @@ footer a{border-bottom:1px solid var(--line)}
 .dot{animation:pop 3.2s ease-in-out infinite}.dot.d2{animation-delay:-1s}.dot.d3{animation-delay:-2s}
 @keyframes pop{0%,100%{opacity:.4;scale:.7}50%{opacity:1;scale:1.1}}
 }
+.pack .lead{margin:10px 0 0;color:var(--sub);font-size:15px}
+.pk{max-width:760px;margin:0 auto;background:var(--paper);border-radius:22px;padding:22px 18px 20px;box-shadow:0 8px 22px rgba(74,63,60,.07);border-top:4px solid #5F8A72}
+.pk-opts{display:grid;gap:14px}
+.opt{display:grid;grid-template-columns:44px 1fr;align-items:center;gap:10px}
+.ol{font-size:14px;color:var(--sub)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button,.stepper button,.pk-act button{font:inherit;cursor:pointer;border:1.5px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:7px 14px;font-size:14px}
+.chips button[aria-checked="true"],.chips button[aria-pressed="true"]{background:#DCE8DE;border-color:#5F8A72;color:#3F6A52}
+.stepper{display:flex;align-items:center;gap:8px}
+.stepper button{width:36px;height:36px;padding:0;font-size:18px;line-height:1}
+.stepper output{min-width:2ch;text-align:center;font-size:22px}
+.stepper .u{color:var(--sub);font-size:14px;margin-left:-4px}
+.pk-bar{display:flex;align-items:center;gap:12px;margin:20px 0 6px;font-size:14px;color:var(--sub)}
+.pk-bar .track{flex:1;height:8px;border-radius:99px;background:var(--line);overflow:hidden}
+.pk-bar i{display:block;height:100%;width:0;background:#5F8A72;border-radius:99px;transition:width .3s}
+.pk-list{display:grid;gap:4px}
+@media(min-width:720px){.pk-list{grid-template-columns:1fr 1fr;column-gap:28px}}
+.grp h4{margin:14px 0 4px;font-size:15px;font-weight:500;color:#5F8A72}
+.grp label{display:flex;align-items:flex-start;gap:10px;padding:6px 2px;font-size:15px;line-height:1.5;cursor:pointer;border-bottom:1px dashed var(--line)}
+.grp input{appearance:none;flex:0 0 20px;width:20px;height:20px;margin:1px 0 0;border:1.5px solid #B7C9BC;border-radius:6px;display:grid;place-items:center;cursor:pointer}
+.grp input:checked{background:#5F8A72;border-color:#5F8A72}
+.grp input:checked::after{content:"";width:5px;height:10px;border:solid #fff;border-width:0 2px 2px 0;rotate:45deg;margin-top:-2px}
+.grp input:checked+span{color:var(--sub);text-decoration:line-through}
+.grp small{color:var(--sub);font-size:13px}
+.pk-act{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:18px}
+.pk-act #pkCopy{background:#5F8A72;border-color:#5F8A72;color:#fff;padding:10px 22px}
+.pk-act .ghost{padding:10px 18px;color:var(--sub)}
+.pk-note{margin:14px 0 0;font-size:12.5px;color:var(--sub);text-align:center;line-height:1.7}
+.pk-cta{display:block;margin-top:16px;padding:14px 16px;border-radius:16px;background:#FBEFF1;text-align:center;font-size:14px;color:var(--ink);line-height:1.8}
+.pk-cta b{display:block;color:#B4606F;font-weight:500}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .pk-cta{background:#3D2A2E}:root:not([data-theme="light"]) .chips button[aria-checked="true"],:root:not([data-theme="light"]) .chips button[aria-pressed="true"]{background:#26342C;color:#BFDCCB}}
+:root[data-theme="dark"] .pk-cta{background:#3D2A2E}:root[data-theme="dark"] .chips button[aria-checked="true"],:root[data-theme="dark"] .chips button[aria-pressed="true"]{background:#26342C;color:#BFDCCB}
+@media(max-width:520px){.nav-pack{display:none}.grp .its{display:grid;grid-template-columns:1fr 1fr;column-gap:12px}.grp label{font-size:14px;gap:8px}.grp small{display:block;font-size:12px}}
+.pk-fold{position:relative;max-height:360px;overflow:hidden}
+.pk-fold::after{content:"";position:absolute;left:0;right:0;bottom:0;height:90px;background:linear-gradient(rgba(252,250,247,0),var(--paper));pointer-events:none}
+.pk-fold.open{max-height:none}.pk-fold.open::after{display:none}
+.pk-more{display:block;margin:6px auto 0;font:inherit;font-size:14px;color:#5F8A72;background:none;border:0;border-bottom:1px solid #5F8A72;padding:4px 2px;cursor:pointer}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .pk-fold::after{background:linear-gradient(rgba(42,36,35,0),var(--paper))}}
+:root[data-theme="dark"] .pk-fold::after{background:linear-gradient(rgba(42,36,35,0),var(--paper))}
 .how{margin-top:20px}
 .steps{list-style:none;padding:0;margin:0 auto;display:grid;gap:10px;max-width:960px}
 @media(min-width:720px){.steps{grid-template-columns:repeat(3,1fr);gap:16px}}
@@ -177,7 +216,7 @@ body{background-image:radial-gradient(circle at 8% 12%,rgba(242,214,218,.55) 0 6
 <header class="top pad">
   <div class="wrap">
     <a class="logo" href="#"><svg class="lg" viewBox="0 0 28 18" aria-hidden="true"><path d="M7 16a5 5 0 0 1-.6-10A6.5 6.5 0 0 1 19 5.2 4.6 4.6 0 0 1 21.5 16z" fill="#F2D6DA"/></svg>Yun端</a>
-    <nav aria-label="頁面導覽"><a href="#products">商品</a><a href="#combo">組合優惠</a><a href="https://line.me/R/ti/p/@554leuor" target="_blank" rel="noopener">聯絡</a></nav>
+    <nav aria-label="頁面導覽"><a href="#products">商品</a><a href="#combo">組合優惠</a><a href="#pack" class="nav-pack">免費工具</a><a href="https://line.me/R/ti/p/@554leuor" target="_blank" rel="noopener">聯絡</a></nav>
   </div>
 </header>
 
@@ -234,6 +273,28 @@ body{background-image:radial-gradient(circle at 8% 12%,rgba(242,214,218,.55) 0 6
     </div>
   </section>
 
+  <section class="sec pack" id="pack" aria-labelledby="h-pack">
+    <div class="sec-h"><p class="kicker">FREE TOOL</p><h2 id="h-pack">出國行李清單</h2><p class="lead">免費使用・選一選就幫你列好，勾完就能出發</p></div>
+    <div class="pk">
+      <div class="pk-opts">
+        <div class="opt"><span class="ol">天數</span>
+          <div class="stepper"><button type="button" id="pkMinus" aria-label="少一天">−</button><output id="pkDays" aria-live="polite">5</output><span class="u">天</span><button type="button" id="pkPlus" aria-label="多一天">＋</button></div></div>
+        <div class="opt"><span class="ol">天氣</span>
+          <div class="chips" role="radiogroup" aria-label="天氣">
+            <button type="button" role="radio" data-w="hot" aria-checked="false">☀️ 熱</button><button type="button" role="radio" data-w="mild" aria-checked="true">🍃 涼爽</button><button type="button" role="radio" data-w="cold" aria-checked="false">❄️ 冷</button></div></div>
+        <div class="opt"><span class="ol">還會</span>
+          <div class="chips">
+            <button type="button" data-x="water" aria-pressed="false">🏖️ 玩水</button><button type="button" data-x="kid" aria-pressed="false">🧒 帶小孩</button><button type="button" data-x="baby" aria-pressed="false">👶 帶寶寶</button></div></div>
+      </div>
+      <div class="pk-bar"><span id="pkCount">已準備 0 / 0</span><span class="track"><i id="pkFill"></i></span></div>
+      <div class="pk-fold" id="pkFold"><div id="pkList" class="pk-list"></div></div>
+      <button type="button" class="pk-more" id="pkMore" aria-expanded="false" aria-controls="pkFold">展開完整清單</button>
+      <div class="pk-act"><button type="button" id="pkCopy">複製清單</button><button type="button" id="pkReset" class="ghost">全部取消勾選</button></div>
+      <p class="pk-note">勾選紀錄只存在你這支手機的瀏覽器裡。清單僅供參考，證件與入境規定請以目的地官方公告為準。</p>
+      <a class="pk-cta" href="https://wanyun566.github.io/yun/#plan">行李準備好了，行程排好了嗎？<b>看旅遊行程規劃助手 →</b></a>
+    </div>
+  </section>
+
   <section class="sec how" aria-labelledby="h-how">
     <div class="sec-h"><p class="kicker">HOW TO BUY</p><h2 id="h-how">購買很簡單</h2></div>
     <ol class="steps">
@@ -256,6 +317,67 @@ body{background-image:radial-gradient(circle at 8% 12%,rgba(242,214,218,.55) 0 6
   </footer>
 </div>
 </main>
+<script>
+(function(){
+  var days=5,weather='mild',ex={water:false,kid:false,baby:false},KEY='yun-pack-v1',done={};
+  try{var sv=JSON.parse(localStorage.getItem(KEY)||'{}');if(sv.d)days=sv.d;if(sv.w)weather=sv.w;if(sv.x)ex=Object.assign(ex,sv.x);if(sv.c)done=sv.c}catch(e){}
+  var $=function(id){return document.getElementById(id)};
+  function save(){try{localStorage.setItem(KEY,JSON.stringify({d:days,w:weather,x:ex,c:done}))}catch(e){}}
+  function build(){
+    var n=Math.min(days,7),wash=days>7,g=[];
+    g.push(['證件與錢',['護照（出發前確認效期）','電子機票／登機資料','住宿訂房資料','信用卡','外幣現金','網卡／eSIM','旅遊保險資料']]);
+    var c=['上衣 '+n+' 件','褲子／裙子 '+Math.max(2,Math.ceil(n/2))+' 件','內衣褲 '+n+' 套','襪子 '+n+' 雙','睡衣','好走的鞋'];
+    if(wash)c.push('洗衣袋、旅行用洗衣精<small>（天數較長，中途洗一次）</small>');
+    if(weather==='hot')c.push('帽子','太陽眼鏡','薄外套<small>（室內冷氣強）</small>');
+    if(weather==='mild')c.push('薄外套','長袖上衣 1–2 件');
+    if(weather==='cold')c.push('保暖外套','發熱衣','圍巾、手套、毛帽','厚襪子');
+    g.push(['衣物',c]);
+    var t=['牙刷、牙膏','洗面乳','保養品','化妝品','眼鏡／隱形眼鏡','梳子、髮圈'];
+    if(weather==='hot'||ex.water)t.push('防曬乳');
+    if(weather==='cold')t.push('護唇膏','乳液');
+    g.push(['盥洗保養',t]);
+    g.push(['電子用品',['手機充電器','行動電源<small>（放隨身行李）</small>','轉接頭<small>（依目的地插座）</small>','耳機']]);
+    g.push(['藥品',['個人常備藥品','OK 繃']]);
+    if(ex.water)g.push(['玩水',['泳衣','拖鞋','防水手機袋','毛巾或快乾巾']]);
+    if(ex.kid)g.push(['小孩',['小孩的證件','多帶一套換洗衣物','小零食','玩具／繪本','小孩的常備藥品']]);
+    if(ex.baby)g.push(['寶寶',['尿布、濕紙巾','奶粉、奶瓶','副食品、寶寶餐具','安撫巾／安撫奶嘴','推車或背巾']]);
+    return g;
+  }
+  function render(){
+    $('pkDays').textContent=days;
+    document.querySelectorAll('.pk [data-w]').forEach(function(b){b.setAttribute('aria-checked',String(b.dataset.w===weather))});
+    document.querySelectorAll('.pk [data-x]').forEach(function(b){b.setAttribute('aria-pressed',String(!!ex[b.dataset.x]))});
+    var h='',tot=0,ok=0;
+    build().forEach(function(gr){
+      h+='<div class="grp"><h4>'+gr[0]+'</h4><div class="its">';
+      gr[1].forEach(function(it){var k=it.replace(/<[^>]+>.*$/,'').replace(/ \d+.*$/,'').trim();var on=!!done[k];tot++;if(on)ok++;
+        h+='<label><input type="checkbox" data-k="'+k+'"'+(on?' checked':'')+'><span>'+it+'</span></label>'});
+      h+='</div></div>';
+    });
+    $('pkList').innerHTML=h;
+    $('pkMore').textContent=$('pkFold').classList.contains('open')?'收合清單':'展開完整清單（'+tot+' 項）';
+    $('pkCount').textContent='已準備 '+ok+' / '+tot;$('pkFill').style.width=(tot?ok/tot*100:0)+'%';
+    save();
+  }
+  function count(){var all=document.querySelectorAll('#pkList input'),ok=0;all.forEach(function(i){if(i.checked)ok++});$('pkCount').textContent='已準備 '+ok+' / '+all.length;$('pkFill').style.width=(all.length?ok/all.length*100:0)+'%'}
+  $('pkList').addEventListener('change',function(e){var k=e.target.dataset.k;if(!k)return;if(e.target.checked)done[k]=1;else delete done[k];count();save()});
+  $('pkMinus').onclick=function(){if(days>1){days--;render()}};
+  $('pkPlus').onclick=function(){if(days<30){days++;render()}};
+  document.querySelectorAll('.pk [data-w]').forEach(function(b){b.onclick=function(){weather=b.dataset.w;render()}});
+  document.querySelectorAll('.pk [data-x]').forEach(function(b){b.onclick=function(){ex[b.dataset.x]=!ex[b.dataset.x];render()}});
+  $('pkMore').onclick=function(){var f=$('pkFold'),o=f.classList.toggle('open');this.setAttribute('aria-expanded',String(o));render();if(!o)$('pack').scrollIntoView({block:'start'})};
+  $('pkReset').onclick=function(){done={};render()};
+  $('pkCopy').onclick=function(){
+    var txt='🧳 出國行李清單（'+days+' 天）\n';
+    build().forEach(function(gr){txt+='\n【'+gr[0]+'】\n';gr[1].forEach(function(it){var k=it.replace(/<[^>]+>.*$/,'').replace(/ \d+.*$/,'').trim();txt+=(done[k]?'☑ ':'☐ ')+it.replace(/<[^>]+>/g,'')+'\n'})});
+    var b=$('pkCopy'),fin=function(m){b.textContent=m;setTimeout(function(){b.textContent='複製清單'},1800)};
+    function fb(){var t=document.createElement('textarea');t.value=txt;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();var r=false;try{r=document.execCommand('copy')}catch(e){}document.body.removeChild(t);fin(r?'已複製 ✓':'複製失敗')}
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(txt).then(function(){fin('已複製 ✓')},fb)}else fb();
+  };
+  render();
+})();
+</script>
+
 
 <script>
 (function(){
