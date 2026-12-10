@@ -77,6 +77,7 @@ a:focus-visible,button:focus-visible{outline:1px solid var(--rose);outline-offse
 .c-plan{--pc:#B4606F;--a-bg:#F2D6DA}
 .c-trip{--pc:#5F8A72;--a-bg:#DCE8DE}
 .c-acct{--pc:#7D6BAE;--a-bg:#E3DDF2}
+.c-baby{--pc:#B8723A;--a-bg:#FBE3CC}
 .prod .cat{color:var(--pc)}
 .prod .more,.prod:hover .more{border-color:var(--pc);color:var(--pc)}
 body:not(.bright){--rose:#B4606F}
@@ -94,10 +95,10 @@ body:not(.bright) .combo p,body:not(.bright) .combo .pr s{color:var(--sub)}
 body:not(.bright) .combo .save{color:var(--rose)}
 body:not(.bright) .combo .go{background:var(--rose);color:#fff;border-radius:999px}
 body:not(.bright) .combo .go:hover{background:var(--rose);filter:brightness(.92)}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .c-plan{--pc:#E59AA7;--a-bg:#3D2A2E}:root:not([data-theme="light"]) .c-trip{--pc:#93C2A6;--a-bg:#26342C}:root:not([data-theme="light"]) .c-acct{--pc:#B7A7E6;--a-bg:#302B42}:root:not([data-theme="light"]) body:not(.bright) .promise li{color:var(--ink)!important}:root:not([data-theme="light"]) body:not(.bright) .combo{background:#3F2930}}
-:root[data-theme="dark"] body:not(.bright) .combo{background:#3F2930}:root[data-theme="dark"] .c-plan{--pc:#E59AA7;--a-bg:#3D2A2E}:root[data-theme="dark"] .c-trip{--pc:#93C2A6;--a-bg:#26342C}:root[data-theme="dark"] .c-acct{--pc:#B7A7E6;--a-bg:#302B42}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .c-plan{--pc:#E59AA7;--a-bg:#3D2A2E}:root:not([data-theme="light"]) .c-trip{--pc:#93C2A6;--a-bg:#26342C}:root:not([data-theme="light"]) .c-acct{--pc:#B7A7E6;--a-bg:#302B42}:root:not([data-theme="light"]) .c-baby{--pc:#E8AE7E;--a-bg:#3D3026}:root:not([data-theme="light"]) body:not(.bright) .promise li{color:var(--ink)!important}:root:not([data-theme="light"]) body:not(.bright) .combo{background:#3F2930}}
+:root[data-theme="dark"] body:not(.bright) .combo{background:#3F2930}:root[data-theme="dark"] .c-plan{--pc:#E59AA7;--a-bg:#3D2A2E}:root[data-theme="dark"] .c-trip{--pc:#93C2A6;--a-bg:#26342C}:root[data-theme="dark"] .c-acct{--pc:#B7A7E6;--a-bg:#302B42}:root[data-theme="dark"] .c-baby{--pc:#E8AE7E;--a-bg:#3D3026}
 /* 明亮版：白底、清楚的玫瑰紅重點色、明亮的淡色畫框 */
-body.bright .c-plan{--a-bg:#FFE1E6}body.bright .c-trip{--a-bg:#FFEAD6}body.bright .c-acct{--a-bg:#E8E4FF}
+body.bright .c-plan{--a-bg:#FFE1E6}body.bright .c-trip{--a-bg:#FFEAD6}body.bright .c-acct{--a-bg:#E8E4FF}body.bright .c-baby{--a-bg:#FFE6CF}
 body.bright{--bg:#FFFFFF;--paper:#FFF5F6;--line:#F0E3E5;--ink:#2B2326;--sub:#6E6467;--rose:#D24F6B;--roseS:#FFE1E6;--sand:#FFEAD6;--mist:#E8E4FF}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) body.bright{--bg:#1C1719;--paper:#2A2124;--line:#3E3236;--ink:#F6EEF0;--sub:#B9ABB0;--rose:#FF8DA4;--roseS:#3F2930;--sand:#3D3125;--mist:#2F2B45}}
 :root[data-theme="dark"] body.bright{--bg:#1C1719;--paper:#2A2124;--line:#3E3236;--ink:#F6EEF0;--sub:#B9ABB0;--rose:#FF8DA4;--roseS:#3F2930;--sand:#3D3125;--mist:#2F2B45}
@@ -183,6 +184,7 @@ body{background-image:radial-gradient(circle at 8% 12%,rgba(242,214,218,.55) 0 6
         <button type="button" id="f-all" data-f="all" aria-pressed="true">全部</button>
         <button type="button" id="f-travel" data-f="travel" aria-pressed="false">旅遊</button>
         <button type="button" id="f-money" data-f="money" aria-pressed="false">記帳</button>
+        <button type="button" id="f-baby" data-f="baby" aria-pressed="false">育兒</button>
       </div>
     </div>
     <div class="grid">
@@ -199,6 +201,11 @@ body{background-image:radial-gradient(circle at 8% 12%,rgba(242,214,218,.55) 0 6
       <a class="prod c-acct" data-g="money" href="https://wanyun566.github.io/Account/buy.html">
         <div class="arch" style="background:var(--a-bg)"><img src="img/acct.jpg" alt="我的記帳本的畫面：支出列表"></div>
         <p class="cat">DAILY</p><h3>我的記帳本</h3><p>每天記一筆，看出錢花到哪裡</p>
+        <span class="pr">NT$199<small>一次買斷</small></span><span class="more">了解更多</span>
+      </a>
+      <a class="prod c-baby" data-g="baby" href="https://wanyun566.github.io/baby-food-diary/sales.html">
+        <div class="arch" style="background:var(--a-bg)"><img src="img/baby.jpg" alt="寶寶飲食小管家的畫面：記一餐按鈕與新手開始步驟"></div>
+        <p class="cat">BABY</p><h3>寶寶飲食小管家</h3><p>記錄寶寶副食品和試吃反應</p>
         <span class="pr">NT$199<small>一次買斷</small></span><span class="more">了解更多</span>
       </a>
     </div>
