@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;600&family=Noto+Sans+TC:wght@400;500;700&display=swap">
 <title>Yun端｜旅遊行程規劃助手・旅遊預算記帳工具</title>
 <meta property="og:type" content="website"><meta property="og:site_name" content="Yun端"><meta property="og:title" content="旅遊行程規劃助手｜Yun端"><meta property="og:description" content="排行程排到頭痛？選好地點和天數，景點、美食一次幫你排好。台灣 22 縣市＋日韓港澳泰，共 34 個地點。"><meta property="og:url" content="https://wanyun566.github.io/yun/"><meta property="og:image" content="https://wanyun566.github.io/yun/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="旅遊行程規劃助手：排行程排到頭痛？選好地點和天數，景點、美食一次幫你排好"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#F6E1DF">
 <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -243,9 +243,27 @@ main{position:relative;z-index:1}
 .plan.best .pp{font-size:40px}
 @media(min-width:620px){.plans{grid-template-columns:1fr 1fr}.plan.best{grid-column:1/-1}}
 </style>
+<style id="brand-frame">
+/* 品牌統一外框：跟品牌首頁同一套底色、字體、頁首頁尾；旅遊系列保留自己的玫瑰粉主色 */
+:root{--bg:#F6F1EC;--card:#FCFAF7;--soft:#F2D6DA;--line:#E5DAD2;--ink:#4A3F3C;--sub:#7A6D68;--main:#B4606F;--mainD:#9A4E5C;--serif:"Noto Serif TC","Songti TC","PMingLiU",serif}
+body{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);letter-spacing:.02em}
+h1,h2,.ticket .num,.price .num,.combo-t{font-family:var(--serif);font-weight:500}
+h1{letter-spacing:.08em}
+h2{letter-spacing:.08em}
+.ticket .num,.price .num{font-weight:600}
+.top{background:rgba(246,241,236,.94)}
+.top .bar{max-width:640px;margin:0 auto;padding:10px 16px 0;display:flex;align-items:center;justify-content:space-between}
+.top .logo{font-family:var(--serif);font-size:19px;font-weight:500;letter-spacing:.12em;color:var(--ink);text-decoration:none}
+.top .ct{font-size:13px;color:var(--sub);text-decoration:none;letter-spacing:.08em;border-bottom:1px solid var(--line)}
+.card{box-shadow:0 6px 20px rgba(74,63,60,.06)}
+footer{margin-top:40px;padding-top:24px;border-top:1px solid var(--line);text-align:center;font-size:13px;color:var(--sub);letter-spacing:.06em;line-height:1.9}
+footer .flogo{display:block;font-family:var(--serif);font-size:17px;color:var(--ink);letter-spacing:.12em;margin-bottom:6px}
+footer a{color:var(--main)}
+.deco{opacity:.5}
+</style>
 </head>
 <body>
-<header class="top"><div class="in">
+<header class="top"><div class="bar"><a class="logo" href="./" aria-label="Yun端 品牌首頁">Yun端</a><a class="ct" href="https://line.me/R/ti/p/@554leuor" target="_blank" rel="noopener">聯絡我們</a></div><div class="in">
 <div class="ptabs" role="tablist" aria-label="選擇商品">
 <a role="tab" href="#plan" data-p="plan" id="tab-plan" aria-controls="p-plan">行程規劃助手<small>NT$299</small></a>
 <a role="tab" href="#budget" data-p="budget" id="tab-budget" aria-controls="p-budget">預算記帳工具<small>NT$199</small></a>
@@ -257,7 +275,6 @@ main{position:relative;z-index:1}
 </div></header>
 <div class="deco" aria-hidden="true"><svg class="deco-l" viewBox="0 0 220 900" preserveAspectRatio="xMidYMin meet" aria-hidden="true"><g transform="translate(30 60) scale(1.3)" fill="#fff"><ellipse cx="20" cy="12" rx="20" ry="8"/><ellipse cx="30" cy="6" rx="11" ry="8"/><ellipse cx="12" cy="7" rx="8" ry="6"/></g><g transform="translate(120 120) rotate(-14) scale(1.4)"><path d="M2 9 Q0 4 3 3 L6 7Z" fill="#E7A6B0"/><rect x="3" y="5" width="24" height="9" rx="4.5" fill="#E7A6B0"/><path d="M22 5 Q28 5 28 9.5 Q28 14 22 14Z" fill="#E7A6B0"/><path d="M12 10 L9 18 Q11 19 13 18 L18 11Z" fill="#E7A6B0"/><path d="M12 8 L9 2 Q11 1 13 2 L17 8Z" fill="#E7A6B0"/><circle cx="11" cy="9.5" r="1.2" fill="#fff"/><circle cx="15" cy="9.5" r="1.2" fill="#fff"/><circle cx="19" cy="9.5" r="1.2" fill="#fff"/></g><path d="M40 190 Q150 230 90 330 T120 470" fill="none" stroke="#E7A6B0" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round"/><g transform="translate(70 330) scale(1.2)"><path d="M10 26 Q0 15 0 10 A10 10 0 0 1 20 10 Q20 15 10 26Z" fill="#9CC3E8"/><circle cx="10" cy="10" r="3.6" fill="#fff"/></g><path transform="translate(160 260) scale(1.4)" d="M6 0 L7.6 4.4 12 6 7.6 7.6 6 12 4.4 7.6 0 6 4.4 4.4Z" fill="#C9B3EC"/><g transform="translate(40 470) scale(1.3)"><rect x="8" y="0" width="12" height="6" rx="3" fill="none" stroke="#9CC3E8" stroke-width="2.4"/><rect x="0" y="5" width="28" height="32" rx="7" fill="#9CC3E8"/><rect x="7" y="9" width="2.4" height="24" rx="1.2" fill="#fff" opacity=".6"/><rect x="18.6" y="9" width="2.4" height="24" rx="1.2" fill="#fff" opacity=".6"/><circle cx="7" cy="39" r="2.4" fill="#9CC3E8"/><circle cx="21" cy="39" r="2.4" fill="#9CC3E8"/></g><path transform="translate(150 430) scale(1.3)" d="M7 12 L1.5 6.5 A3.2 3.2 0 0 1 7 2.8 A3.2 3.2 0 0 1 12.5 6.5Z" fill="#E7A6B0"/><g transform="translate(110 600) scale(1)" fill="#fff"><ellipse cx="20" cy="12" rx="20" ry="8"/><ellipse cx="30" cy="6" rx="11" ry="8"/><ellipse cx="12" cy="7" rx="8" ry="6"/></g><g transform="translate(60 690) scale(1.3)"><rect x="0" y="5" width="30" height="20" rx="6" fill="#E7A6B0"/><rect x="8" y="1" width="10" height="6" rx="2" fill="#E7A6B0"/><circle cx="15" cy="15" r="6" fill="#fff"/><circle cx="15" cy="15" r="3.4" fill="#E7A6B0"/></g><path transform="translate(40 800) scale(1.2)" d="M6 0 L7.6 4.4 12 6 7.6 7.6 6 12 4.4 7.6 0 6 4.4 4.4Z" fill="#9CC3E8"/><g transform="translate(130 820) rotate(10) scale(1.1)"><path d="M2 9 Q0 4 3 3 L6 7Z" fill="#C9B3EC"/><rect x="3" y="5" width="24" height="9" rx="4.5" fill="#C9B3EC"/><path d="M22 5 Q28 5 28 9.5 Q28 14 22 14Z" fill="#C9B3EC"/><path d="M12 10 L9 18 Q11 19 13 18 L18 11Z" fill="#C9B3EC"/><path d="M12 8 L9 2 Q11 1 13 2 L17 8Z" fill="#C9B3EC"/><circle cx="11" cy="9.5" r="1.2" fill="#fff"/><circle cx="15" cy="9.5" r="1.2" fill="#fff"/><circle cx="19" cy="9.5" r="1.2" fill="#fff"/></g></svg><svg class="deco-r" viewBox="0 0 220 900" preserveAspectRatio="xMidYMin meet" aria-hidden="true"><path transform="translate(40 50) scale(1.4)" d="M6 0 L7.6 4.4 12 6 7.6 7.6 6 12 4.4 7.6 0 6 4.4 4.4Z" fill="#E7A6B0"/><g transform="translate(80 110) scale(1.2)" fill="#fff"><ellipse cx="20" cy="12" rx="20" ry="8"/><ellipse cx="30" cy="6" rx="11" ry="8"/><ellipse cx="12" cy="7" rx="8" ry="6"/></g><g transform="translate(140 210) scale(1.3)"><path d="M10 26 Q0 15 0 10 A10 10 0 0 1 20 10 Q20 15 10 26Z" fill="#E7A6B0"/><circle cx="10" cy="10" r="3.6" fill="#fff"/></g><path d="M150 260 Q60 320 120 420 T80 560" fill="none" stroke="#9CC3E8" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round"/><g transform="translate(40 320) rotate(18) scale(1.3)"><path d="M2 9 Q0 4 3 3 L6 7Z" fill="#9CC3E8"/><rect x="3" y="5" width="24" height="9" rx="4.5" fill="#9CC3E8"/><path d="M22 5 Q28 5 28 9.5 Q28 14 22 14Z" fill="#9CC3E8"/><path d="M12 10 L9 18 Q11 19 13 18 L18 11Z" fill="#9CC3E8"/><path d="M12 8 L9 2 Q11 1 13 2 L17 8Z" fill="#9CC3E8"/><circle cx="11" cy="9.5" r="1.2" fill="#fff"/><circle cx="15" cy="9.5" r="1.2" fill="#fff"/><circle cx="19" cy="9.5" r="1.2" fill="#fff"/></g><path transform="translate(160 380) scale(1.3)" d="M7 12 L1.5 6.5 A3.2 3.2 0 0 1 7 2.8 A3.2 3.2 0 0 1 12.5 6.5Z" fill="#C9B3EC"/><g transform="translate(110 470) scale(1.3)"><rect x="0" y="5" width="30" height="20" rx="6" fill="#9CC3E8"/><rect x="8" y="1" width="10" height="6" rx="2" fill="#9CC3E8"/><circle cx="15" cy="15" r="6" fill="#fff"/><circle cx="15" cy="15" r="3.4" fill="#9CC3E8"/></g><g transform="translate(50 580) scale(1.2)"><rect x="8" y="0" width="12" height="6" rx="3" fill="none" stroke="#E7A6B0" stroke-width="2.4"/><rect x="0" y="5" width="28" height="32" rx="7" fill="#E7A6B0"/><rect x="7" y="9" width="2.4" height="24" rx="1.2" fill="#fff" opacity=".6"/><rect x="18.6" y="9" width="2.4" height="24" rx="1.2" fill="#fff" opacity=".6"/><circle cx="7" cy="39" r="2.4" fill="#E7A6B0"/><circle cx="21" cy="39" r="2.4" fill="#E7A6B0"/></g><path transform="translate(170 650) scale(1.2)" d="M6 0 L7.6 4.4 12 6 7.6 7.6 6 12 4.4 7.6 0 6 4.4 4.4Z" fill="#C9B3EC"/><g transform="translate(40 720) scale(1.1)" fill="#fff"><ellipse cx="20" cy="12" rx="20" ry="8"/><ellipse cx="30" cy="6" rx="11" ry="8"/><ellipse cx="12" cy="7" rx="8" ry="6"/></g><g transform="translate(150 780) scale(1.1)"><path d="M10 26 Q0 15 0 10 A10 10 0 0 1 20 10 Q20 15 10 26Z" fill="#C9B3EC"/><circle cx="10" cy="10" r="3.6" fill="#fff"/></g></svg></div>
 <main>
-<p class="brand">☁️ <b>Yun端</b> 出品</p>
 <div class="panel" id="p-plan" role="tabpanel" aria-labelledby="tab-plan">
 <h1>旅遊行程規劃助手</h1>
 <p class="lead">沒時間查資料？選好地點和天數，每天要逛的景點、要吃的東西，一次幫你排好。</p>
@@ -634,7 +651,7 @@ main{position:relative;z-index:1}
 <path d="M150 150 l1.2 3 3 1.2 -3 1.2 -1.2 3 -1.2 -3 -3 -1.2 3 -1.2z" fill="#C9B3EC"/>
 </svg>
 <p class="bye">準備好了嗎？祝你旅途愉快 ♡</p></div>
-<footer>有任何問題，歡迎加官方 LINE 詢問 ☁️<br><a href="https://line.me/R/ti/p/@554leuor" target="_blank" rel="noopener" style="color:var(--main)">https://line.me/R/ti/p/@554leuor</a><br>聯絡信箱：<a href="mailto:c1231335388@gmail.com" style="color:var(--main)">c1231335388@gmail.com</a><br>© Yun端</footer>
+<footer><span class="flogo">Yun端</span>有任何問題，歡迎到 <a href="https://line.me/R/ti/p/@554leuor" target="_blank" rel="noopener">官方 LINE @554leuor</a> 詢問<br>聯絡信箱：<a href="mailto:c1231335388@gmail.com">c1231335388@gmail.com</a><br>© Yun端</footer>
 </main>
 <div class="buybar"><a href="https://api.payuni.com.tw/api/uop/receive_info/2/1/HTCU1151101000484/yFoTU7Vswppkudfc5NHH7" target="_blank" rel="noopener" id="buyBar">慶祝價 NT$299・立即購買 →</a></div>
 <script>
