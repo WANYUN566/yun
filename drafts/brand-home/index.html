@@ -146,6 +146,23 @@ footer a{border-bottom:1px solid var(--line)}
 .dot{animation:pop 3.2s ease-in-out infinite}.dot.d2{animation-delay:-1s}.dot.d3{animation-delay:-2s}
 @keyframes pop{0%,100%{opacity:.4;scale:.7}50%{opacity:1;scale:1.1}}
 }
+.how{margin-top:20px}
+.steps{list-style:none;padding:0;margin:0 auto;display:grid;gap:14px;max-width:960px;counter-reset:none}
+@media(min-width:720px){.steps{grid-template-columns:repeat(3,1fr);gap:22px}}
+.steps li{background:var(--paper);border-radius:20px;padding:22px 20px 20px;box-shadow:0 8px 22px rgba(74,63,60,.06);text-align:center}
+.steps .n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--rose);color:#fff;font-size:16px;margin-bottom:8px}
+.steps li:nth-child(2) .n{background:#5F8A72}.steps li:nth-child(3) .n{background:#7D6BAE}
+.steps h3{font-size:18px;margin:0 0 6px;font-weight:500}
+.steps p{text-wrap:balance;margin:0;color:var(--sub);font-size:15px;line-height:1.7}
+.ask{position:relative;max-width:960px;margin:28px auto 0;border-radius:22px;padding:34px 22px 30px;text-align:center;background:#FBF1E6;border:1.5px dashed #E6D2BE}
+.ask h3{font-size:21px;margin:0 0 8px;font-weight:500}
+.ask p{margin:0 auto 18px;color:var(--sub);font-size:15px;max-width:26em;text-wrap:balance}
+.ask .line{display:inline-block;background:#5F8A72;color:#fff;border-radius:999px;padding:12px 28px;font-size:15px;letter-spacing:.1em;border:0}
+.ask .fi{width:40px;height:40px}.ask .fi svg{width:20px;height:20px}
+.ask .a1{top:-16px;left:18px;rotate:-10deg}.ask .a2{bottom:-14px;right:20px;rotate:8deg}
+footer{margin-top:60px}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .ask{background:#2E2925;border-color:#4A3F38}}
+:root[data-theme="dark"] .ask{background:#2E2925;border-color:#4A3F38}
 .promise li{display:inline-flex;align-items:center;justify-content:center;gap:6px}
 .promise svg{width:17px;height:17px;flex:0 0 17px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 @media(max-width:520px){.promise li{background:var(--paper);font-size:14px}}
@@ -214,6 +231,22 @@ body{background-image:radial-gradient(circle at 8% 12%,rgba(242,214,218,.55) 0 6
       <div><p class="cat">BUNDLE</p><h3>旅遊全攻略組合</h3><p>行程規劃助手＋旅遊預算與花費管理</p></div>
       <div class="pr">NT$399<s>NT$498</s><span class="save">現省 NT$99</span></div>
       <a class="go" href="https://wanyun566.github.io/yun/#combo">了解組合</a>
+    </div>
+  </section>
+
+  <section class="sec how" aria-labelledby="h-how">
+    <div class="sec-h"><p class="kicker">HOW TO BUY</p><h2 id="h-how">購買很簡單</h2></div>
+    <ol class="steps">
+      <li><span class="n">1</span><h3>選好商品付款</h3><p>按「立即購買」，透過 PayUni 付款</p></li>
+      <li><span class="n">2</span><h3>到官方 LINE 傳資料</h3><p>照商品頁說明，打字傳付款資訊</p></li>
+      <li><span class="n">3</span><h3>收到網址就能用</h3><p>24 小時內收到工具網址，<br>手機打開就能用</p></li>
+    </ol>
+    <div class="ask">
+      <span class="fi a1" style="--bg:#E3DDF2;--fc:#7D6BAE" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 19.5s-7-4.2-7-9.2a3.9 3.9 0 0 1 7-2.4 3.9 3.9 0 0 1 7 2.4c0 5-7 9.2-7 9.2z"/></svg></span>
+      <span class="fi a2" style="--bg:#DCE8DE;--fc:#5F8A72" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5l2.5 5.2 5.6.8-4 4 .9 5.6-5-2.7-5 2.7.9-5.6-4-4 5.6-.8z"/></svg></span>
+      <h3>不確定哪個適合你？</h3>
+      <p>買之前可以先加官方 LINE 問問看，<br>會在 24 小時內回覆。</p>
+      <a class="line" href="https://line.me/R/ti/p/@554leuor" target="_blank" rel="noopener">加官方 LINE 問問看</a>
     </div>
   </section>
 
