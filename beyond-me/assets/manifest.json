@@ -1,0 +1,31 @@
+{
+  "brand": "Yun端",
+  "product": "另一個我｜人生可能性探索",
+  "format": "WebP",
+  "hero": "assets/hero.webp",
+  "cardBack": "assets/card-back.webp",
+  "roles": {
+    "A": {"name":"自由漫遊者","image":"assets/roles/A-wanderer.webp","colors":["#789EAD","#D2DFDA","#D9BE85"]},
+    "B": {"name":"靈感創造者","image":"assets/roles/B-creator.webp","colors":["#C991A6","#E7C4CE","#C6B6DD"]},
+    "C": {"name":"溫柔守護者","image":"assets/roles/C-guardian.webp","colors":["#A8B8A0","#E3D5BA","#F1E9D9"]},
+    "D": {"name":"智慧觀察者","image":"assets/roles/D-observer.webp","colors":["#7285A5","#B9C6D6","#E1D7C7"]},
+    "E": {"name":"豐盛開拓者","image":"assets/roles/E-pioneer.webp","colors":["#D9BE85","#BA8C59","#F1E3C6"]},
+    "F": {"name":"秩序建築師","image":"assets/roles/F-architect.webp","colors":["#73968E","#B9C9BD","#C5A778"]},
+    "G": {"name":"心靈尋光者","image":"assets/roles/G-seeker.webp","colors":["#B8A7CF","#777699","#E5DBEF"]},
+    "H": {"name":"生活造夢家","image":"assets/roles/H-dreamer.webp","colors":["#DBAA92","#E8D2B3","#B5C7A2"]}
+  },
+  "questions": {
+    "Q1": [
+      {"option":1,"alt":"海邊小屋與沿岸小徑","image":"assets/scenes/Q1-1-seaside.webp"},
+      {"option":2,"alt":"陽光下的靈感工作室","image":"assets/scenes/Q1-2-studio.webp"},
+      {"option":3,"alt":"溫暖的村落與露天咖啡座","image":"assets/scenes/Q1-3-village.webp"},
+      {"option":4,"alt":"安靜的秘密圖書館","image":"assets/scenes/Q1-4-library.webp"}
+    ],
+    "Q2": [
+      {"option":1,"alt":"寫給未來自己的信","image":"assets/symbols/Q2-1-letter.webp"},
+      {"option":2,"alt":"理想花園的金色鑰匙","image":"assets/symbols/Q2-2-key.webp"},
+      {"option":3,"alt":"指向未知機會的羅盤","image":"assets/symbols/Q2-3-compass.webp"},
+      {"option":4,"alt":"世界秘密的圖鑑","image":"assets/symbols/Q2-4-atlas.webp"}
+    ]
+  }
+}

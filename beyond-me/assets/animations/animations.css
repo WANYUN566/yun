@@ -1,0 +1,45 @@
+/* Yun端｜另一個我 — optional reusable motion utilities */
+/* Set these classes on your existing page elements; no external dependency. */
+.bm-fade-in { animation: bm-fade-in .55s ease-out both; }
+.bm-float { animation: bm-float 4.6s ease-in-out infinite; }
+.bm-glow { position: relative; isolation: isolate; overflow: hidden; }
+.bm-glow::after {
+  content: ""; position: absolute; pointer-events: none; inset: 0;
+  background: radial-gradient(ellipse at 50% 51%, rgba(255,233,174,.23), transparent 63%);
+  animation: bm-glow 4s ease-in-out infinite;
+}
+.bm-option { transition: transform .2s ease, box-shadow .2s ease; }
+@media (hover: hover) {
+  .bm-option:hover { transform: translateY(-3px); }
+}
+.bm-option:is(.is-selected,[aria-pressed="true"],[aria-checked="true"]) {
+  box-shadow: 0 0 0 2px #D9BE85, 0 0 17px rgba(217,190,133,.37);
+}
+.bm-flip { perspective: 1000px; }
+.bm-flip-inner {
+  display: grid; transform-style: preserve-3d;
+  transition: transform .72s cubic-bezier(.22,.65,.35,1);
+}
+.bm-flip.is-revealed .bm-flip-inner { transform: rotateY(180deg); }
+.bm-flip-front, .bm-flip-back {
+  grid-area: 1/1; -webkit-backface-visibility: hidden; backface-visibility: hidden;
+}
+.bm-flip-front { transform: rotateY(180deg); }
+.bm-butterfly { mix-blend-mode: multiply; }
+@keyframes bm-fade-in {
+  from { opacity: 0; transform: translateY(9px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes bm-float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+@keyframes bm-glow {
+  0%,100% { opacity: .2; }
+  50% { opacity: .8; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bm-fade-in,.bm-float,.bm-glow::after { animation: none; }
+  .bm-option,.bm-flip-inner { transition: none; }
+  .bm-option:hover { transform: none; }
+}

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>另一個我｜人生可能性探索</title>
+<meta name="claude:search" content="Yun端推出的繁體中文自我探索網頁。旅人穿過一扇門走進「未境」，回答 12 道情境題，翻開卡牌，得到主要與次要兩種探索角色的分析，並可儲存一張插畫風格的角色分享卡。手繪奇幻故事書風格，類似人格測驗但以故事進行。">
+<meta name="description" content="如果人生不只有現在這一種活法，你還可能成為什麼樣的人？走進未境，用 12 道題找到你的探索角色。">
+<meta name="theme-color" content="#FBF6ED">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="另一個我｜人生可能性探索">
+<meta property="og:description" content="如果人生不只有現在這一種活法，你還可能成為什麼樣的人？">
+<meta property="og:url" content="https://wanyun566.github.io/yun/beyond-me/">
+<meta property="og:image" content="https://wanyun566.github.io/yun/beyond-me/assets/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/animations/animations.css?v=10">
+<link rel="stylesheet" href="css/style.css?v=10">
+</head>
+<body data-time="dawn">
+
+<button class="music" id="music" type="button" aria-pressed="false" hidden>
+  <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M18 36V12l20-4v24M18 18l20-4M18 36a5.500 4.500 0 1 1-11 0 5.500 4.500 0 0 1 11 0zM38 32a5.500 4.500 0 1 1-11 0 5.500 4.500 0 0 1 11 0z"/><path class="slash" d="M7 7l34 34"/></svg><span>開啟音樂</span>
+</button>
+
+<main id="home" class="home">
+  <div class="gate" id="gate">
+    <div class="view bm-glow">
+      <img src="assets/hero.webp" width="559" height="1402" alt="爬滿玫瑰的石拱門敞開著，門後是飄浮的島嶼、雲海與一條小路">
+      <i style="left:62.6%;top:30.2%"></i><i style="left:53%;top:19.6%"></i><i style="left:23%;top:51.5%"></i><i style="left:82%;top:51.5%"></i>
+    </div>
+  </div>
+  <div class="home-text">
+    <picture class="flutter">
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/animations/butterfly-loop-poster.webp">
+      <source srcset="assets/animations/butterfly-loop.webp" type="image/webp">
+      <img class="bm-butterfly" src="assets/animations/butterfly-loop.gif" width="352" height="352" alt="" loading="lazy">
+    </picture>
+    <p class="brand">Yun端</p>
+    <h1 class="title"><span class="title-zh">另一個我</span><span class="title-sub">人生可能性探索</span><span class="title-en" lang="en">Beyond Me</span></h1>
+    <p class="tagline">如果人生不只有現在這一種活法，<br>你還可能成為什麼樣的人？</p>
+    <div class="actions" id="home-actions">
+      <button class="btn" id="start" type="button">開啟探索之旅</button>
+    </div>
+    <p class="facts">12 道探索題目，大約 3～5 分鐘</p>
+    <div class="prologue">
+      <p>在你熟悉的生活之外，有一個名為未境的世界。那裡收藏著尚未實現的想法、被忽略的能力，以及你還沒有發現的人生可能性。</p>
+    </div>
+    <p class="fine" id="disclaimer">本工具為娛樂性自我探索及個人反思用途，並非正式心理測驗、心理診斷、職涯鑑定、命理預測或財務建議。探索結果僅提供參考及思考方向，不代表使用者固定不變的人格，也不應作為重大人生決策的唯一依據。</p>
+    <p class="fine">你的回答只留在這個瀏覽器分頁裡，不會上傳，也不需要填寫任何個人資料。</p>
+    <noscript><p class="fine">這趟旅程需要開啟瀏覽器的 JavaScript 才能進行。</p></noscript>
+  </div>
+</main>
+
+<main id="stage" class="stage" hidden></main>
+
+<dialog id="card-dialog" class="card-dialog" aria-label="探索卡圖片">
+  <p>長按圖片（電腦請按右鍵），選擇「儲存圖片」。</p>
+  <img id="card-full" alt="">
+  <button class="btn" type="button" data-close>關閉</button>
+</dialog>
+<dialog id="restart-dialog" class="ask-dialog" aria-labelledby="restart-title">
+  <h2 id="restart-title">要重新探索嗎？</h2>
+  <p>這次的答案與結果會被清除。想留下探索卡的話，記得先下載。</p>
+  <div class="actions"><button class="btn" type="button" id="restart-yes">清除並重新探索</button><button class="btn quiet" type="button" data-close>先不要</button></div>
+</dialog>
+
+<script src="js/config.js?v=10"></script>
+<script src="js/data.js?v=10"></script>
+<script src="js/engine.js?v=10"></script>
+<script src="js/card.js?v=10"></script>
+<script src="js/app.js?v=10"></script>
+<script src="js/music.js?v=10"></script>
+</body>
+</html>
